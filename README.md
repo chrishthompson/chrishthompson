@@ -1,15 +1,13 @@
 ### Hey, I'm Chris.
 
-I'm a robotics engineer who never really picked a lane. I write Rust and TypeScript, design PCBs, tune PX4 flight controllers, and occasionally build factory machines. I run Idea7 and 7th Axis, where the bugs can either segfault or dent drywall.
+I like making cool things, from robots with custom PCBs to cloud apps for small businesses.
 
-Outside of client work, I spend a lot of time with our volunteer STEM nonprofit: starting community makerspaces, teaching kids how things work, and coaching youth robotics teams (still the fastest way I know to stay humble about my own engineering).
+I helped open three makerspaces through our nonprofit and still coach robotics when I can. I love seeing a kid's eyes light up when they say, “Come see what I made!”
 
-Most of my older work is client-owned or bolted to something too heavy to `git push`, so my public repos are only part of the story.
+### Open source
 
-### Recent open source
+- [Core7](https://github.com/core7io) — self-hosted tools for video calls, email, and coding agents
+- [Fellowship42](https://github.com/idea7io/fellowship42) — church software that lets congregations control their own data
+- [bob-bot](https://github.com/idea7io/bob-bot) — a ball-herding robot by the Thought Wranglers, a team I coached
 
-- **[Fellowship42](https://github.com/idea7io/fellowship42)** — portable church management software on Cloudflare Workers so churches can own their data
-- **[bob-bot](https://github.com/idea7io/bob-bot)** — ESP32 ball-collecting robot (firmware, phone app, and CAD) built with the youth robotics team I coach
-- **[core7io](https://github.com/core7io)** — open-source building blocks in the Core7 series (`core7meet`, `core7send`, and more coming)
-
-Always happy to talk shop — [chris@idea7.cc](mailto:chris@idea7.cc).
+[What are you making?](mailto:chris@idea7.cc)
