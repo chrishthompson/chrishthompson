@@ -12,5 +12,3 @@ I helped open three makerspaces through our nonprofit and still coach robotics w
 
 ### Client Projects
 - Lot's of cool projects! Learn more at [Idea7](https://idea7.io)
-
-[What are you making?](mailto:chris@idea7.cc)
